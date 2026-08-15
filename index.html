@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letterly - Letter Writing Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Letterly</h1>
+        <p>Your little space for meaningful words.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Writing Section -->
+        <section class="writer">
+
+            <h2>Write Your Letter</h2>
+
+            <label for="letterType">Letter Type</label>
+            <select id="letterType">
+                <option value="Friendly">Friendly</option>
+                <option value="Formal">Formal</option>
+                <option value="Thank You">Thank You</option>
+                <option value="Birthday">Birthday</option>
+                <option value="Appreciation">Appreciation</option>
+            </select>
+
+            <label for="recipient">To</label>
+            <input
+                type="text"
+                id="recipient"
+                placeholder="Enter recipient's name"
+            >
+
+            <label for="sender">From</label>
+            <input
+                type="text"
+                id="sender"
+                placeholder="Enter your name"
+            >
+
+            <label for="message">Your Letter</label>
+
+            <textarea
+                id="message"
+                placeholder="Start writing your letter..."
+            ></textarea>
+
+            <div class="counter">
+                <span id="wordCount">0 words</span>
+                <span id="charCount">0 characters</span>
+            </div>
+
+            <div class="buttons">
+                <button id="clearBtn">Clear</button>
+                <button id="printBtn">Print Letter</button>
+            </div>
+
+        </section>
+
+
+        <!-- Preview Section -->
+        <section class="preview-section">
+
+            <h2>Preview</h2>
+
+            <article class="letter-paper">
+
+                <p class="letter-type" id="previewType">
+                    Friendly Letter
+                </p>
+
+                <p id="previewDate"></p>
+
+                <p>
+                    Dear <span id="previewRecipient">Friend</span>,
+                </p>
+
+                <p class="preview-message" id="previewMessage">
+                    Your letter will appear here...
+                </p>
+
+                <div class="signature">
+                    <p>Warmly,</p>
+                    <strong id="previewSender">Your Name</strong>
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with words and a little bit of code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

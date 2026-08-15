@@ -1,0 +1,254 @@
+/* ------------------------------
+   General Styles
+------------------------------ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f5f0e8;
+    color: #333;
+    min-height: 100vh;
+}
+
+
+/* ------------------------------
+   Header
+------------------------------ */
+
+.header {
+    text-align: center;
+    padding: 40px 20px 25px;
+}
+
+.header h1 {
+    font-size: 3rem;
+    color: #5d4b3d;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #857568;
+    font-size: 1rem;
+}
+
+
+/* ------------------------------
+   Main Layout
+------------------------------ */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto 50px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+
+/* ------------------------------
+   Writing Area
+------------------------------ */
+
+.writer,
+.preview-section {
+    background: #fffaf3;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(70, 55, 40, 0.08);
+}
+
+h2 {
+    color: #5d4b3d;
+    margin-bottom: 20px;
+}
+
+
+/* ------------------------------
+   Form
+------------------------------ */
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: #6d5c4f;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #d8cec1;
+    border-radius: 8px;
+
+    background: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #a98f78;
+}
+
+textarea {
+    min-height: 220px;
+    resize: vertical;
+}
+
+
+/* ------------------------------
+   Counter
+------------------------------ */
+
+.counter {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 8px;
+
+    color: #8b7a6c;
+    font-size: 0.8rem;
+}
+
+
+/* ------------------------------
+   Buttons
+------------------------------ */
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-family: inherit;
+    font-size: 0.95rem;
+
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+#clearBtn {
+    background: #e5ddd3;
+    color: #51463e;
+}
+
+#printBtn {
+    background: #705c4b;
+    color: white;
+}
+
+
+/* ------------------------------
+   Letter Preview
+------------------------------ */
+
+.letter-paper {
+    background: #fffdf8;
+
+    min-height: 520px;
+
+    padding: 45px;
+
+    border: 1px solid #e4dace;
+
+    box-shadow: 0 5px 18px rgba(70, 55, 40, 0.06);
+
+    line-height: 1.8;
+}
+
+.letter-type {
+    text-align: center;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    font-size: 0.75rem;
+
+    color: #a08d7c;
+
+    margin-bottom: 20px;
+}
+
+#previewDate {
+    text-align: right;
+
+    color: #8c7b6b;
+
+    font-size: 0.85rem;
+
+    margin-bottom: 35px;
+}
+
+.preview-message {
+    margin-top: 20px;
+
+    white-space: pre-wrap;
+
+    min-height: 160px;
+}
+
+.signature {
+    margin-top: 40px;
+}
+
+
+/* ------------------------------
+   Footer
+------------------------------ */
+
+footer {
+    text-align: center;
+
+    padding: 20px;
+
+    color: #918276;
+
+    font-size: 0.85rem;
+}
+
+
+/* ------------------------------
+   Responsive Design
+------------------------------ */
+
+@media (max-width: 800px) {
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 2.4rem;
+    }
+
+    .letter-paper {
+        padding: 30px;
+    }
+}
