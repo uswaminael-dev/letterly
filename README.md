@@ -1,34 +1,58 @@
 # Letterly
 
-Letterly is a simple beginner-friendly letter writing application built with HTML, CSS, and JavaScript.
+### Your little space for meaningful words.
 
-It allows users to write a letter and see a live preview while they type.
+Letterly is an intermediate-level letter-writing web application built entirely with HTML, CSS, and Vanilla JavaScript.
+
+It provides a cozy digital writing environment where users can create, customize, save, search, and print letters.
+
+---
 
 ## Features
 
-- Choose a letter type
-- Enter recipient name
-- Enter sender name
-- Write a letter
 - Live letter preview
+- Multiple letter types
+- Letter templates
+- Rich text formatting
+- Bold, italic and underline
+- Text alignment
+- Font selection
+- Font size selection
+- Multiple paper themes
+- Dark mode
 - Word counter
 - Character counter
-- Clear the letter
-- Print the finished letter
+- Reading-time estimate
+- Automatic saving
+- LocalStorage persistence
+- Create, read, update and delete letters
+- Search saved letters
+- Undo and redo
+- Keyboard shortcuts
+- Print-ready letters
+- Custom toast notifications
+- Delete confirmation modal
 - Responsive design
+- Mobile-friendly layout
 
-## Technologies Used
+---
+
+## Technologies
+
+This project uses only:
 
 - HTML5
 - CSS3
-- JavaScript
+- Vanilla JavaScript
 
-No frameworks, libraries, APIs, or backend are required.
+No frameworks or backend are required.
+
+---
 
 ## Project Structure
 
 ```text
-letterly/
+Letterly/
 │
 ├── index.html
 ├── style.css
